@@ -1,0 +1,33 @@
+{
+  "id": "kinche-barley-butter",
+  "kind": "recipe",
+  "name": "Barley kinche with butter",
+  "source_name": "Ye'nech gebs kinche be'kibe",
+  "name_amharic": "የገብስ ቅንጬ በቂቤ",
+  "aliases": ["barley kinche", "kinche be kibe", "Ethiopian cracked barley porridge"],
+  "description": "A simple Ethiopian breakfast of split white barley cooked until tender and finished with butter.",
+  "food_code": "010183",
+  "collections": ["staple", "breakfast"],
+  "dietary": ["vegetarian"],
+  "time_minutes": 40,
+  "servings": 3,
+  "prepared_weight_g": 944,
+  "prepared_volume_ml": null,
+  "ingredients": [
+    {"name": "white split barley", "grams": 285, "macrofactor_search": "pearled barley dry"},
+    {"name": "water", "grams": 1500, "macrofactor_search": "water"},
+    {"name": "salt", "grams": 7, "macrofactor_search": "salt"},
+    {"name": "butter", "grams": 75, "macrofactor_search": "butter salted"}
+  ],
+  "steps": [
+    "Bring the water to a boil.",
+    "Add the split barley and simmer until tender, about 35 minutes.",
+    "Stir in the salt and butter and cook for another two minutes.",
+    "Remove from the heat and serve hot."
+  ],
+  "reference_nutrition_per_100g": {"energy_kcal": 174, "protein_g": 2.3, "fat_g": 8.1, "carbohydrate_g": 21.6, "calcium_mg": 9, "iron_mg": 2.1, "zinc_mg": 0.37, "vitamin_a_rae_mcg": 40, "vitamin_d_mcg": 0.1, "folate_mcg": 2},
+  "validation_notes": ["The source notes that oil may replace butter; this record preserves the butter formulation."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [23, 24], "pdf_pages": [43, 44], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

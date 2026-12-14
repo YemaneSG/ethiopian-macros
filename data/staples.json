@@ -1,0 +1,67 @@
+[
+  {
+    "id": "injera-brown-teff",
+    "kind": "prepared_food",
+    "name": "Brown teff injera",
+    "grain": "brown",
+    "source_name": "Enjera, teff, brown",
+    "aliases": ["brown teff enjera", "ye'keye teff enjera", "injera", "enjera"],
+    "food_code": "010110",
+    "collections": ["staple", "fasting", "feast"],
+    "dietary": ["vegan"],
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 153,
+      "protein_g": 4.4,
+      "fat_g": 1.3,
+      "available_carbohydrate_g": 28.9,
+      "fiber_g": 4.1,
+      "water_g": 60.3,
+      "ash_g": 1.0
+    },
+    "provenance": {
+      "source": "Ethiopian Food Composition Table 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Food-Composition-Table-2025.pdf",
+      "printed_page": 53,
+      "pdf_page": 65,
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    },
+    "macrofactor": {
+      "entry_type": "custom_food_per_100g",
+      "share_url": null
+    }
+  },
+  {
+    "id": "injera-white-teff",
+    "kind": "prepared_food",
+    "name": "White teff injera",
+    "grain": "white",
+    "source_name": "Enjera, teff, white",
+    "aliases": ["white teff enjera", "ye'nech teff enjera", "injera", "enjera"],
+    "food_code": "010111",
+    "collections": ["staple", "fasting", "feast"],
+    "dietary": ["vegan"],
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 150,
+      "protein_g": 4.4,
+      "fat_g": 1.2,
+      "available_carbohydrate_g": 28.4,
+      "fiber_g": 3.8,
+      "water_g": 61.4,
+      "ash_g": 0.8
+    },
+    "provenance": {
+      "source": "Ethiopian Food Composition Table 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Food-Composition-Table-2025.pdf",
+      "printed_page": 53,
+      "pdf_page": 65,
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    },
+    "macrofactor": {
+      "entry_type": "custom_food_per_100g",
+      "share_url": null
+    }
+  }
+]
+

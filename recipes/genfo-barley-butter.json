@@ -1,0 +1,37 @@
+{
+  "id": "genfo-barley-butter",
+  "kind": "recipe",
+  "name": "Barley genfo with butter",
+  "source_name": "Ye'nech gebs genfo be'kibe",
+  "name_amharic": "የገብስ ገንፎ በቂቤ",
+  "aliases": ["barley genfo", "genfo be kibe", "Ethiopian barley porridge"],
+  "description": "Pearled white barley porridge served with a butter-and-berbere well, yogurt, and green pepper paste.",
+  "food_code": "010184",
+  "collections": ["staple", "breakfast"],
+  "dietary": ["vegetarian"],
+  "time_minutes": 17,
+  "servings": 4,
+  "prepared_weight_g": 1565,
+  "prepared_volume_ml": 1454,
+  "ingredients": [
+    {"name": "white pearled barley flour", "grams": 300, "macrofactor_search": "barley flour"},
+    {"name": "salt", "grams": 10, "macrofactor_search": "salt"},
+    {"name": "water", "grams": 1150, "macrofactor_search": "water"},
+    {"name": "butter", "grams": 70, "macrofactor_search": "butter salted"},
+    {"name": "berbere", "grams": 10, "macrofactor_search": "berbere spice"},
+    {"name": "green pepper paste", "grams": 90, "macrofactor_search": "green chili pepper paste"},
+    {"name": "plain yogurt", "grams": 150, "macrofactor_search": "plain whole milk yogurt"}
+  ],
+  "steps": [
+    "Sift the barley flour and bring the water to a boil, reserving about one cup of the hot water.",
+    "Salt the boiling water, add the flour, and stir constantly so no lumps form.",
+    "Add the reserved water gradually and cook covered for about 12 minutes, stirring intermittently.",
+    "Mix the melted butter with berbere. Shape the porridge in a bowl, form a well, and pour in the seasoned butter.",
+    "Serve hot with the yogurt and green pepper paste."
+  ],
+  "reference_nutrition_per_100g": {"energy_kcal": 112, "protein_g": 2.2, "fat_g": 5.0, "carbohydrate_g": 12.9, "calcium_mg": 18, "iron_mg": 1.4, "zinc_mg": 0.73, "vitamin_a_rae_mcg": 21, "vitamin_d_mcg": 0.1, "folate_mcg": 4},
+  "validation_notes": ["The national formulation includes the yogurt and green pepper paste in the ingredient list and cooked yield."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [19, 20], "pdf_pages": [39, 40], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

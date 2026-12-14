@@ -1,0 +1,35 @@
+{
+  "id": "kitfo",
+  "kind": "recipe",
+  "name": "Kitfo - well-cooked home version",
+  "source_name": "Kitfo",
+  "name_amharic": "ክትፎ",
+  "aliases": ["ketfo", "Ethiopian minced beef with mitmita and butter"],
+  "description": "Minced beef seasoned with mitmita, cardamom, salt, and butter. The national source documents raw, lightly cooked, and well-cooked forms; this public home recipe defaults to well-cooked.",
+  "food_code": "070153",
+  "collections": ["feast", "special-occasion"],
+  "dietary": ["contains-meat", "contains-dairy"],
+  "time_minutes": 30,
+  "servings": 3,
+  "prepared_weight_g": 893,
+  "prepared_volume_ml": 835,
+  "ingredients": [
+    {"name": "lean ground beef", "grams": 750, "macrofactor_search": "ground beef 90% lean raw"},
+    {"name": "mitmita", "grams": 10, "macrofactor_search": "mitmita spice"},
+    {"name": "Ethiopian cardamom", "grams": 3, "macrofactor_search": "cardamom ground"},
+    {"name": "salt", "grams": 10, "macrofactor_search": "salt"},
+    {"name": "butter or niter kibbeh", "grams": 120, "macrofactor_search": "clarified butter ghee"}
+  ],
+  "steps": [
+    "Combine the ground beef with mitmita, cardamom, and salt.",
+    "Cook while stirring until the center reaches 160 F / 71 C as measured with a food thermometer.",
+    "Fold in the melted butter or niter kibbeh until evenly combined.",
+    "Serve hot with injera or kocho."
+  ],
+  "food_safety": "For home preparation, USDA advises cooking ground beef to 160 F / 71 C and preventing cross-contamination. Raw or lightly cooked ground beef carries foodborne-illness risk.",
+  "reference_nutrition_per_100g": {"energy_kcal": 215, "protein_g": 16.8, "fat_g": 15.9, "carbohydrate_g": 1.0, "calcium_mg": 16, "iron_mg": 3.0, "zinc_mg": 3.8, "vitamin_a_rae_mcg": 73, "vitamin_d_mcg": 0.2, "folate_mcg": 0},
+  "validation_notes": ["The national formulation's ingredient weights total 893 g, matching the reported product weight. Cooking to 160 F may change the finished yield. Weigh the actual batch.", "The recipe book reports 215 kcal per 100 g. The composition table (food code 070153, printed p. 208) lists 894 kJ alongside 197 kcal, which are inconsistent. This benchmark uses the recipe book value."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [173, 174], "pdf_pages": [193, 194], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

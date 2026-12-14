@@ -1,0 +1,41 @@
+{
+  "id": "beef-tibs",
+  "kind": "recipe",
+  "name": "Beef tibs",
+  "source_name": "Ye'bere siga tibs",
+  "name_amharic": "የበሬ ስጋ ጥብስ",
+  "aliases": ["siga tibs", "tibs", "beef tebs", "Ethiopian sauteed beef"],
+  "description": "Diced beef quickly sauteed with onion, tomato, green pepper, rosemary, mitmita, cardamom, oil, and butter.",
+  "food_code": "070156",
+  "collections": ["feast", "special-occasion"],
+  "dietary": ["contains-meat", "contains-dairy"],
+  "time_minutes": 14,
+  "servings": 3,
+  "prepared_weight_g": 529,
+  "prepared_volume_ml": null,
+  "ingredients": [
+    {"name": "beef, trimmed and diced", "grams": 395, "macrofactor_search": "beef sirloin raw lean"},
+    {"name": "onion, sliced", "grams": 118, "macrofactor_search": "onion raw"},
+    {"name": "vegetable oil", "grams": 30, "macrofactor_search": "vegetable oil"},
+    {"name": "green pepper, sliced", "grams": 22, "macrofactor_search": "green chili pepper raw"},
+    {"name": "butter or niter kibbeh", "grams": 22, "macrofactor_search": "clarified butter ghee"},
+    {"name": "mitmita", "grams": 15, "macrofactor_search": "mitmita spice"},
+    {"name": "salt", "grams": 6, "macrofactor_search": "salt"},
+    {"name": "Ethiopian cardamom", "grams": 1, "macrofactor_search": "cardamom ground"},
+    {"name": "tomato, sliced", "grams": 88, "macrofactor_search": "tomato raw"},
+    {"name": "fresh rosemary", "grams": 4, "macrofactor_search": "rosemary fresh"}
+  ],
+  "steps": [
+    "Dice and trim the beef. Heat the oil in a wide pan over medium-high heat.",
+    "Add the beef and stir continuously for about three minutes.",
+    "Add the onion, followed by the tomato and green pepper, and cook until just tender.",
+    "Season with mitmita, cardamom, butter, and salt, then finish with rosemary.",
+    "Cook the beef to a safe temperature appropriate for the cut and serve hot with injera."
+  ],
+  "food_safety": "Avoid cross-contamination. For intact beef pieces, USDA advises at least 145 F / 63 C followed by a three-minute rest; mechanically tenderized or ground products require different handling.",
+  "reference_nutrition_per_100g": {"energy_kcal": 191, "protein_g": 15.4, "fat_g": 12.6, "carbohydrate_g": 3.1, "calcium_mg": 21, "iron_mg": 2.8, "zinc_mg": 3.44, "vitamin_a_rae_mcg": 23, "vitamin_d_mcg": 0.1, "folate_mcg": 6},
+  "validation_notes": ["The source uses assorted trimmed beef parts; the selected MacroFactor match and fat percentage can materially change the result."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [175, 176], "pdf_pages": [195, 196], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

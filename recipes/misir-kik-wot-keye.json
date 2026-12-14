@@ -1,0 +1,38 @@
+{
+  "id": "misir-kik-wot-keye",
+  "kind": "recipe",
+  "name": "Keye misir kik wot",
+  "source_name": "Misir kik wot, keye",
+  "name_amharic": "ምስር ክክ ወጥ በቀይ",
+  "aliases": ["misir wot", "misir wat", "mesir wot", "yemisr wot", "red lentil stew"],
+  "description": "A vegan split-lentil stew slowly cooked with onion, tomato, berbere, garlic, and oil.",
+  "food_code": "030093",
+  "collections": ["fasting", "everyday"],
+  "dietary": ["vegan"],
+  "time_minutes": 48,
+  "servings": 5,
+  "prepared_weight_g": 1413,
+  "prepared_volume_ml": 1200,
+  "ingredients": [
+    {"name": "split red lentils, dry", "grams": 250, "macrofactor_search": "red lentils dry"},
+    {"name": "onion, finely chopped", "grams": 90, "macrofactor_search": "onion raw"},
+    {"name": "vegetable oil", "grams": 95, "macrofactor_search": "vegetable oil"},
+    {"name": "berbere", "grams": 34, "macrofactor_search": "berbere spice"},
+    {"name": "tomato, finely chopped", "grams": 80, "macrofactor_search": "tomato raw"},
+    {"name": "garlic, mashed", "grams": 10, "macrofactor_search": "garlic raw"},
+    {"name": "salt", "grams": 13, "macrofactor_search": "salt"},
+    {"name": "water", "grams": 1700, "macrofactor_search": "water"}
+  ],
+  "steps": [
+    "Cook the onion slowly until golden, then add the oil and cook for three minutes.",
+    "Stir in the berbere, then the tomato and garlic, cooking until fragrant and reduced.",
+    "Add the lentils with water as needed and simmer, stirring occasionally, until tender, about 27 minutes.",
+    "Add the remaining water, boil briefly, and season with salt.",
+    "Serve hot with injera."
+  ],
+  "reference_nutrition_per_100g": {"energy_kcal": 131, "protein_g": 5.5, "fat_g": 7.3, "carbohydrate_g": 9.4, "calcium_mg": 13, "iron_mg": 1.9, "zinc_mg": 0.69, "vitamin_a_rae_mcg": 2, "vitamin_d_mcg": 0, "folate_mcg": 11},
+  "validation_notes": ["The national recipe uses 95 g oil; household and restaurant versions may differ substantially in fat per 100 g."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [133, 134], "pdf_pages": [153, 154], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

@@ -1,0 +1,32 @@
+{
+  "id": "chechebsa-brown-teff",
+  "kind": "recipe",
+  "name": "Brown teff chechebsa",
+  "source_name": "Ye'teff chechebsa",
+  "name_amharic": "የጤፍ ጨጨብሳ",
+  "aliases": ["teff chechebsa", "kita firfir", "kitcha fit-fit"],
+  "description": "Pieces of unleavened brown teff bread coated with butter and berbere, commonly eaten for breakfast or as a snack.",
+  "food_code": "010189",
+  "collections": ["staple", "breakfast"],
+  "dietary": ["vegetarian"],
+  "time_minutes": 10,
+  "servings": 3,
+  "prepared_weight_g": 965,
+  "prepared_volume_ml": null,
+  "ingredients": [
+    {"name": "unfermented brown teff flatbread", "grams": 800, "macrofactor_search": "teff flatbread"},
+    {"name": "butter", "grams": 135, "macrofactor_search": "butter salted"},
+    {"name": "berbere", "grams": 30, "macrofactor_search": "berbere spice"}
+  ],
+  "steps": [
+    "Cool the teff flatbread and tear it into small pieces.",
+    "Melt the butter and stir in the berbere.",
+    "Pour the seasoned butter over the bread and toss until evenly coated.",
+    "Serve hot."
+  ],
+  "reference_nutrition_per_100g": {"energy_kcal": 338, "protein_g": 6.6, "fat_g": 15.3, "carbohydrate_g": 40.5, "calcium_mg": 91, "iron_mg": 13.7, "zinc_mg": 2.29, "vitamin_a_rae_mcg": 71, "vitamin_d_mcg": 0.2, "folate_mcg": 51},
+  "validation_notes": ["The source recipe starts with already prepared unfermented brown teff bread."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [66, 67], "pdf_pages": [86, 87], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

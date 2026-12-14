@@ -1,0 +1,38 @@
+{
+  "id": "tikil-gomen-carrot",
+  "kind": "recipe",
+  "name": "Tikil gomen with carrot",
+  "source_name": "Tikile gomen be'carrot",
+  "name_amharic": "ጥቅል ጎመን በካሮት",
+  "aliases": ["tikil gomen", "tikle gomen", "atakilt wot", "atkilt wot", "Ethiopian cabbage and carrot"],
+  "description": "A mild vegan stew of cabbage and carrot cooked with onion, garlic, green pepper, and oil.",
+  "food_code": "040085",
+  "collections": ["fasting", "everyday"],
+  "dietary": ["vegan"],
+  "time_minutes": 38,
+  "servings": 3,
+  "prepared_weight_g": 1032,
+  "prepared_volume_ml": null,
+  "ingredients": [
+    {"name": "white cabbage, chopped", "grams": 680, "macrofactor_search": "cabbage raw"},
+    {"name": "carrot, peeled and sliced", "grams": 355, "macrofactor_search": "carrot raw"},
+    {"name": "garlic, mashed", "grams": 19, "macrofactor_search": "garlic raw"},
+    {"name": "onion, chopped", "grams": 142, "macrofactor_search": "onion raw"},
+    {"name": "vegetable oil", "grams": 88, "macrofactor_search": "vegetable oil"},
+    {"name": "salt", "grams": 13, "macrofactor_search": "salt"},
+    {"name": "green pepper, sliced", "grams": 19, "macrofactor_search": "green chili pepper raw"},
+    {"name": "water", "grams": 400, "macrofactor_search": "water"}
+  ],
+  "steps": [
+    "Cook the onion over low heat until golden, then add the oil and cook for four minutes.",
+    "Add the carrot and cook briefly, followed by the garlic.",
+    "Add the cabbage and cook for about 24 minutes, stirring from the bottom so it cooks evenly.",
+    "Add the green pepper, season with salt, and cook for another minute.",
+    "Serve hot with injera."
+  ],
+  "reference_nutrition_per_100g": {"energy_kcal": 114, "protein_g": 1.6, "fat_g": 8.7, "carbohydrate_g": 5.7, "calcium_mg": 37, "iron_mg": 0.9, "zinc_mg": 0.27, "vitamin_a_rae_mcg": 264, "vitamin_d_mcg": 0, "folate_mcg": 13},
+  "validation_notes": ["Atakilt/atkilt is a broader search alias. This record is specifically the source's cabbage-and-carrot formulation and contains no potato."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [222, 223], "pdf_pages": [242, 243], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

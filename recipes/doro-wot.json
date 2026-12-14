@@ -1,0 +1,44 @@
+{
+  "id": "doro-wot",
+  "kind": "recipe",
+  "name": "Doro wot",
+  "source_name": "Doro wot",
+  "name_amharic": "ዶሮ ወጥ",
+  "aliases": ["doro wat", "doro wet", "Ethiopian chicken stew"],
+  "description": "A long-cooked holiday chicken stew with a deeply reduced onion-and-berbere base, seasoned butter, spices, and boiled eggs.",
+  "food_code": "070152",
+  "collections": ["feast", "holiday", "genna", "timkat"],
+  "dietary": ["contains-meat", "contains-dairy", "contains-egg"],
+  "time_minutes": 166,
+  "servings": 6,
+  "prepared_weight_g": 2491,
+  "prepared_volume_ml": null,
+  "ingredients": [
+    {"name": "skinless chicken pieces, bone-in", "grams": 636, "macrofactor_search": "chicken meat and skinless pieces raw", "match_note": "The source weight is for cleaned bone-in pieces; database edible-portion assumptions vary."},
+    {"name": "onion, finely chopped", "grams": 1000, "macrofactor_search": "onion raw"},
+    {"name": "berbere", "grams": 170, "macrofactor_search": "berbere spice"},
+    {"name": "butter or niter kibbeh", "grams": 50, "macrofactor_search": "clarified butter ghee"},
+    {"name": "black pepper", "grams": 5, "macrofactor_search": "black pepper ground"},
+    {"name": "vegetable oil", "grams": 378, "macrofactor_search": "vegetable oil"},
+    {"name": "salt", "grams": 20, "macrofactor_search": "salt"},
+    {"name": "garlic, mashed", "grams": 45, "macrofactor_search": "garlic raw"},
+    {"name": "ginger, mashed", "grams": 45, "macrofactor_search": "ginger root raw"},
+    {"name": "mekelesha spice blend", "grams": 4, "macrofactor_search": "Ethiopian spice blend"},
+    {"name": "whole eggs", "grams": 184, "macrofactor_search": "egg whole raw"},
+    {"name": "water", "grams": 3400, "macrofactor_search": "water"}
+  ],
+  "steps": [
+    "Cook the onion over low heat for about 25 minutes, stirring constantly, then add the oil and cook for another 18 minutes.",
+    "Add the berbere and cook slowly for about 42 minutes, adding small amounts of hot water to prevent sticking.",
+    "Add the garlic and ginger, then the chicken. Cook the chicken in the sauce for about 40 minutes.",
+    "Add the remaining water, simmer, and season with black pepper and mekelesha.",
+    "Stir in the butter. Boil and peel the eggs, add them to the stew, and cook until the chicken reaches 165 F / 74 C.",
+    "Season with salt and serve with injera."
+  ],
+  "food_safety": "USDA advises cooking all poultry to 165 F / 74 C, measured with a food thermometer. Keep raw chicken and its utensils separate from ready-to-eat foods.",
+  "reference_nutrition_per_100g": {"energy_kcal": 219, "protein_g": 6.8, "fat_g": 18.4, "carbohydrate_g": 5.1, "calcium_mg": 24, "iron_mg": 1.2, "zinc_mg": 0.62, "vitamin_a_rae_mcg": 17, "vitamin_d_mcg": 0.1, "folate_mcg": 8},
+  "validation_notes": ["This national formulation is oil-rich and uses bone-in chicken. Household versions can differ sharply; weigh the actual cooked batch and review the chicken database match."],
+  "provenance": {"source": "Ethiopian Foods Recipe Book 2025", "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf", "printed_pages": [189, 190, 191], "pdf_pages": [209, 210, 211], "verified_from_rendered_pdf": true, "verified_on": "2026-12-13"},
+  "macrofactor": {"import_from_link": true, "share_url": null}
+}
+

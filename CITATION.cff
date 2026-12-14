@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the project and its EPHI/FAO sources."
+title: "Ethiopian Macros"
+type: dataset
+version: 0.1.0
+license: CC-BY-4.0
+abstract: "A source-traceable Ethiopian recipe and prepared-food dataset designed for accurate food logging and URL import into MacroFactor."
+authors:
+  - name: "Ethiopian Macros contributors"
+references:
+  - type: report
+    title: "The Ethiopian Food Composition Table 2025"
+    authors:
+      - name: "Ethiopian Public Health Institute"
+      - name: "Food and Agriculture Organization of the United Nations"
+    year: 2025
+

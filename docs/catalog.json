@@ -1,0 +1,434 @@
+[
+  {
+    "id": "beef-tibs",
+    "name": "Beef tibs",
+    "food_code": "070156",
+    "kind": "recipe",
+    "collections": [
+      "feast",
+      "special-occasion"
+    ],
+    "path": "recipes/beef-tibs.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 191,
+      "protein_g": 15.4,
+      "fat_g": 12.6,
+      "carbohydrate_g": 3.1,
+      "calcium_mg": 21,
+      "iron_mg": 2.8,
+      "zinc_mg": 3.44,
+      "vitamin_a_rae_mcg": 23,
+      "vitamin_d_mcg": 0.1,
+      "folate_mcg": 6
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        175,
+        176
+      ],
+      "pdf_pages": [
+        195,
+        196
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "chechebsa-brown-teff",
+    "name": "Brown teff chechebsa",
+    "food_code": "010189",
+    "kind": "recipe",
+    "collections": [
+      "staple",
+      "breakfast"
+    ],
+    "path": "recipes/chechebsa-brown-teff.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 338,
+      "protein_g": 6.6,
+      "fat_g": 15.3,
+      "carbohydrate_g": 40.5,
+      "calcium_mg": 91,
+      "iron_mg": 13.7,
+      "zinc_mg": 2.29,
+      "vitamin_a_rae_mcg": 71,
+      "vitamin_d_mcg": 0.2,
+      "folate_mcg": 51
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        66,
+        67
+      ],
+      "pdf_pages": [
+        86,
+        87
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "doro-wot",
+    "name": "Doro wot",
+    "food_code": "070152",
+    "kind": "recipe",
+    "collections": [
+      "feast",
+      "holiday",
+      "genna",
+      "timkat"
+    ],
+    "path": "recipes/doro-wot.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 219,
+      "protein_g": 6.8,
+      "fat_g": 18.4,
+      "carbohydrate_g": 5.1,
+      "calcium_mg": 24,
+      "iron_mg": 1.2,
+      "zinc_mg": 0.62,
+      "vitamin_a_rae_mcg": 17,
+      "vitamin_d_mcg": 0.1,
+      "folate_mcg": 8
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        189,
+        190,
+        191
+      ],
+      "pdf_pages": [
+        209,
+        210,
+        211
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "genfo-barley-butter",
+    "name": "Barley genfo with butter",
+    "food_code": "010184",
+    "kind": "recipe",
+    "collections": [
+      "staple",
+      "breakfast"
+    ],
+    "path": "recipes/genfo-barley-butter.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 112,
+      "protein_g": 2.2,
+      "fat_g": 5.0,
+      "carbohydrate_g": 12.9,
+      "calcium_mg": 18,
+      "iron_mg": 1.4,
+      "zinc_mg": 0.73,
+      "vitamin_a_rae_mcg": 21,
+      "vitamin_d_mcg": 0.1,
+      "folate_mcg": 4
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "gomen-kitfo",
+    "name": "Gomen kitfo",
+    "food_code": "040094",
+    "kind": "recipe",
+    "collections": [
+      "feast",
+      "special-occasion"
+    ],
+    "path": "recipes/gomen-kitfo.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 315,
+      "protein_g": 9.2,
+      "fat_g": 25.5,
+      "carbohydrate_g": 6.8,
+      "calcium_mg": 871,
+      "iron_mg": 12.0,
+      "zinc_mg": 1.39,
+      "vitamin_a_rae_mcg": 428,
+      "vitamin_d_mcg": 0.4,
+      "folate_mcg": 100
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        218,
+        219
+      ],
+      "pdf_pages": [
+        238,
+        239
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "kinche-barley-butter",
+    "name": "Barley kinche with butter",
+    "food_code": "010183",
+    "kind": "recipe",
+    "collections": [
+      "staple",
+      "breakfast"
+    ],
+    "path": "recipes/kinche-barley-butter.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 174,
+      "protein_g": 2.3,
+      "fat_g": 8.1,
+      "carbohydrate_g": 21.6,
+      "calcium_mg": 9,
+      "iron_mg": 2.1,
+      "zinc_mg": 0.37,
+      "vitamin_a_rae_mcg": 40,
+      "vitamin_d_mcg": 0.1,
+      "folate_mcg": 2
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        23,
+        24
+      ],
+      "pdf_pages": [
+        43,
+        44
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "kitfo",
+    "name": "Kitfo - well-cooked home version",
+    "food_code": "070153",
+    "kind": "recipe",
+    "collections": [
+      "feast",
+      "special-occasion"
+    ],
+    "path": "recipes/kitfo.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 215,
+      "protein_g": 16.8,
+      "fat_g": 15.9,
+      "carbohydrate_g": 1.0,
+      "calcium_mg": 16,
+      "iron_mg": 3.0,
+      "zinc_mg": 3.8,
+      "vitamin_a_rae_mcg": 73,
+      "vitamin_d_mcg": 0.2,
+      "folate_mcg": 0
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        173,
+        174
+      ],
+      "pdf_pages": [
+        193,
+        194
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "misir-kik-wot-keye",
+    "name": "Keye misir kik wot",
+    "food_code": "030093",
+    "kind": "recipe",
+    "collections": [
+      "fasting",
+      "everyday"
+    ],
+    "path": "recipes/misir-kik-wot-keye.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 131,
+      "protein_g": 5.5,
+      "fat_g": 7.3,
+      "carbohydrate_g": 9.4,
+      "calcium_mg": 13,
+      "iron_mg": 1.9,
+      "zinc_mg": 0.69,
+      "vitamin_a_rae_mcg": 2,
+      "vitamin_d_mcg": 0,
+      "folate_mcg": 11
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        133,
+        134
+      ],
+      "pdf_pages": [
+        153,
+        154
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "shiro-wot-keye-field-pea",
+    "name": "Keye shiro wot - field pea",
+    "food_code": "030085",
+    "kind": "recipe",
+    "collections": [
+      "fasting",
+      "everyday"
+    ],
+    "path": "recipes/shiro-wot-keye-field-pea.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 133,
+      "protein_g": 2.1,
+      "fat_g": 11.4,
+      "carbohydrate_g": 4.8,
+      "calcium_mg": 11,
+      "iron_mg": 2.0,
+      "zinc_mg": 0.39,
+      "vitamin_a_rae_mcg": 5,
+      "vitamin_d_mcg": 0,
+      "folate_mcg": 3
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        107,
+        108
+      ],
+      "pdf_pages": [
+        127,
+        128
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "tikil-gomen-carrot",
+    "name": "Tikil gomen with carrot",
+    "food_code": "040085",
+    "kind": "recipe",
+    "collections": [
+      "fasting",
+      "everyday"
+    ],
+    "path": "recipes/tikil-gomen-carrot.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 114,
+      "protein_g": 1.6,
+      "fat_g": 8.7,
+      "carbohydrate_g": 5.7,
+      "calcium_mg": 37,
+      "iron_mg": 0.9,
+      "zinc_mg": 0.27,
+      "vitamin_a_rae_mcg": 264,
+      "vitamin_d_mcg": 0,
+      "folate_mcg": 13
+    },
+    "provenance": {
+      "source": "Ethiopian Foods Recipe Book 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Foods-Recipe-Book-2025.pdf",
+      "printed_pages": [
+        222,
+        223
+      ],
+      "pdf_pages": [
+        242,
+        243
+      ],
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "injera-brown-teff",
+    "name": "Brown teff injera",
+    "food_code": "010110",
+    "kind": "prepared_food",
+    "collections": [
+      "staple",
+      "fasting",
+      "feast"
+    ],
+    "path": "foods/injera-brown-teff.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 153,
+      "protein_g": 4.4,
+      "fat_g": 1.3,
+      "available_carbohydrate_g": 28.9,
+      "fiber_g": 4.1,
+      "water_g": 60.3,
+      "ash_g": 1.0
+    },
+    "provenance": {
+      "source": "Ethiopian Food Composition Table 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Food-Composition-Table-2025.pdf",
+      "printed_page": 53,
+      "pdf_page": 65,
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  },
+  {
+    "id": "injera-white-teff",
+    "name": "White teff injera",
+    "food_code": "010111",
+    "kind": "prepared_food",
+    "collections": [
+      "staple",
+      "fasting",
+      "feast"
+    ],
+    "path": "foods/injera-white-teff.html",
+    "reference_nutrition_per_100g": {
+      "energy_kcal": 150,
+      "protein_g": 4.4,
+      "fat_g": 1.2,
+      "available_carbohydrate_g": 28.4,
+      "fiber_g": 3.8,
+      "water_g": 61.4,
+      "ash_g": 0.8
+    },
+    "provenance": {
+      "source": "Ethiopian Food Composition Table 2025",
+      "source_url": "https://ephi.gov.et/wp-content/uploads/2026/02/Ethiopian-Food-Composition-Table-2025.pdf",
+      "printed_page": 53,
+      "pdf_page": 65,
+      "verified_from_rendered_pdf": true,
+      "verified_on": "2026-12-13"
+    }
+  }
+]

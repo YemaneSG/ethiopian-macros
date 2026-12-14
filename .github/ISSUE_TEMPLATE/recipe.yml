@@ -1,0 +1,36 @@
+name: Add or improve a recipe
+description: Propose a sourced Ethiopian recipe, variant, or correction.
+title: "[recipe]: "
+labels: [recipe, needs-review]
+body:
+  - type: input
+    id: dish
+    attributes:
+      label: Dish and variant
+      placeholder: "Example: shiro wot - Gurage household formulation"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Cultural and regional context
+      description: Explain how this version is named, where it is prepared, and meaningful variations.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Evidence and source
+      description: Link a publication or describe how the household formulation and cooked yield were measured.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Contributor checks
+      options:
+        - label: I can provide ingredient gram weights.
+          required: true
+        - label: I can provide or help measure the final cooked weight.
+          required: true
+
