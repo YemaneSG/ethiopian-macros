@@ -1,4 +1,4 @@
-restaurant,city,source_url,observed_dish,normalized_id,observed_on,notes
+restaurant,city,source_url,observed_dish,candidate_recipe_id,observed_on,notes
 Nile Ethiopian Restaurant,"Washington, DC",https://nilerestaurantdc.com/,Nile Tibs,beef-tibs,2026-12-13,"Beef or lamb cubes"
 Nile Ethiopian Restaurant,"Washington, DC",https://nilerestaurantdc.com/,Kitfo,kitfo,2026-12-13,"Minced lean beef with mitmita"
 Nile Ethiopian Restaurant,"Washington, DC",https://nilerestaurantdc.com/,Doro Wot,doro-wot,2026-12-13,"Chicken dish"

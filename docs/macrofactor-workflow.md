@@ -11,6 +11,8 @@
 7. Enter that measured number in **Total Weight**. Logging by grams is usually more repeatable than assuming equal ladles.
 8. Compare per-100-g energy, protein, and fat with the national reference. The Ethiopian table reports available carbohydrate, which excludes fiber. Compare it with the app's net carbs where appropriate.
 
+If the app cannot read a link, choose **New Recipe → Build from Scratch** and enter the gram weights and preparation details from the page. Save it to your recipe library with **Create**. [MacroFactor recipe creation instructions](https://help.macrofactorapp.com/en/articles/6-create-and-add-a-custom-recipe)
+
 ## Route B: create a per-100-g custom food
 
 Use this for a restaurant meal, family batch, or prepared food when the ingredient recipe is unavailable but a reliable composition reference exists.

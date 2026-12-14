@@ -6,9 +6,9 @@ The initial catalog combines three signals:
 
 1. dishes identified as winter-holiday or special-occasion foods in Ethiopian public sources;
 2. fasting dishes suitable for the Orthodox fast preceding Genna;
-3. repeated appearances on a small sample of active Ethiopian restaurant menus in Chicago, Washington, DC, and Los Angeles.
+3. repeated appearances on a small sample of Ethiopian restaurant menus and public menu summaries in Washington, DC, and Los Angeles.
 
-The menu sample prioritizes work; it does not measure national consumption or define authenticity.
+The menu sample helps prioritize work. A candidate recipe ID points to a dish family for discovery. For example, a restaurant's chickpea shiro can motivate coverage of shiro without matching the field-pea recipe we publish. Menu observations provide no nutrition or recipe evidence.
 
 ## Primary nutrition source
 
